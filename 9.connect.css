@@ -1,0 +1,388 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    background-color: black;
+}
+.navbar{
+    height: 100px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 30px;
+    color: rgb(18, 240, 240);
+    margin-left: 10px;
+    font-weight: bolder;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.form{
+    display:flex;
+}
+.input{
+    height: 35px;
+    width: 450px;
+    font-size: 20px;
+    font-weight: bolder;
+    border: 0px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s linear;
+}
+.input:hover{
+    transform: scale(1.1);
+    background-color:rgb(18, 240, 240) ;
+    color: white;
+    text-shadow: 0px 5px 30px rgb(7, 7, 7);
+
+}
+.icon{
+    background-color: rgb(18, 240, 240);
+    height: 35px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+}
+.icon2{
+    color: rgb(18, 240, 240);
+    font-size: 40px;
+    margin-right: 10px;
+    display: flex;
+    text-align: center;
+    margin-left: 0px;
+    
+}
+.logo2{
+    font-size: 20px;
+    margin-top: 5px;
+}
+#a1{
+    color: rgb(18, 240, 240);
+    text-decoration: none;
+}
+#a1:active{
+    color: white;
+}
+
+
+
+/* container */
+
+.container{
+    height: 300px;
+    background-color: cyan;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+.box1{
+    height: 250px;
+    width: 250px;
+    background-image: url("https://zebronics.com/cdn/shop/products/Zeb-Jetpro-pic1.jpg?v=1659091933&width=2048");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box1:hover{
+    transform: scale(1.1);
+}
+.box2{
+    height: 250px;
+    width: 250px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdhLzueT_qZwDb9G9tS6UD49d4q9exiQr0Li-8a-Nveoh6CH8mNa8cJkLPFXKAjpGImyg&usqp=CAU");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box2:hover{
+    transform: scale(1.1);
+}
+.box3{
+    height: 250px;
+    width: 250px;
+    background-image: url("https://images-na.ssl-images-amazon.com/images/I/71yMYxGpaML._AC_SL1500_.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box3:hover{
+    transform: scale(1.1);
+}
+.box4{
+    height: 250px;
+    width: 250px;
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/I/61rf2-6CPtL._AC_UL600_SR600,600_.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box4:hover{
+    transform: scale(1.1);
+}
+
+/* insert new dev */
+
+.div1class{
+    height: 250px;
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px rgb(88, 203, 207);
+    transition: all 1s ease;
+    animation: ani1 1s  ease;
+    border: 2px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes ani1{
+    0%{
+        transform: rotate3d(0,0,0,0deg);
+    }
+    100%{
+        transform: rotate3d(10,10,10,360deg);
+    }
+}
+.p1class{
+    font-size: 50px;
+    text-shadow: 0px 5px 50px black;
+    color: red;
+    font-weight: bolder;
+}
+
+/* container 2 */
+.container2{
+    height: 200px;
+    background-color: rgb(61, 163, 163);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+.box5{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://powerhouseexpress.com.pk/cdn/shop/files/space-rs-606-headphone.jpg?v=1689409423");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box5:hover{
+    transform: scale(1.1);
+}
+.box6{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://images.philips.com/is/image/philipsconsumer/c7dfa5caf34949b1b6c0b0c0004b1a17?wid=700&hei=700&$pnglarge$");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box6:hover{
+    transform: scale(1.1);
+}
+.box7{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://static-01.daraz.pk/p/15683b4d42aa85f966abc86919de77fb.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box7:hover{
+    transform: scale(1.1);
+}
+.box8{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://media.istockphoto.com/id/1422851316/vector/3d-white-realistic-headphones-isolated-on-white-background-vector-illustration.jpg?s=612x612&w=0&k=20&c=MVbeXLM9X6jh4P9C3DYmA4FP-Ctqjpl4U7tqvEgv7rg=");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box8:hover{
+    transform: scale(1.1);
+}
+.price{
+    height: 30px;
+    background-color:rgb(61, 163, 163);
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+P{
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    transition: all 0.5s linear;
+}
+p:hover{
+    transform: scale(1.1);
+    text-shadow: 0px 5px 50px white;
+    cursor: pointer;
+}
+
+/* container 3 */
+.container3{
+    height: 200px;
+    background-color: rgb(61, 163, 163);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+.box9{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://media.s-bol.com/B6OE0Zp0ZlKY/1200x1200.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box9:hover{
+    transform: scale(1.1);
+}
+.box10{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://m.media-amazon.com/images/I/61EkW1BUMRL._AC_SL1500_.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box10:hover{
+    transform: scale(1.1);
+}
+.box11{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaYejn3pwdbSJ_vDIdHT5E2aDJIWx6Y2RwpPPk42fhQjBxbfDTxUFMJh_wMGxTL-IM7Qk&usqp=CAU");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box11:hover{
+    transform: scale(1.1);
+}
+.box12{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://homepoint.pk/media/catalog/product/cache/3ed5cb5229c25b4543902f9f11a53344/j/b/jbl-tune-205bt-in-ear-headphone.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box12:hover{
+    transform: scale(1.1);
+}
+
+/* container 4 */
+.container4{
+    height: 200px;
+    background-color: rgb(61, 163, 163);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+.box13{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://plus.unsplash.com/premium_photo-1678099940967-73fe30680949?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box13:hover{
+    transform: scale(1.1);
+}
+.box14{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://en.pimg.jp/041/742/410/1/41742410.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box14:hover{
+    transform: scale(1.1);
+}
+.box15{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://images.priceoye.pk/faster-solo-wireless-stereo-headphones-s4hd-pakistan-priceoye-uxhq8.jpg");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box15:hover{
+    transform: scale(1.1);
+}
+.box16{
+    height: 150px;
+    width: 150px;
+    background-image: url("https://arysahulatbazar.pk/wp-content/uploads/2023/11/Screenshot_4-7.png");
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 5px 50px black;
+    transition: all 0.5s linear;
+}
+.box16:hover{
+    transform: scale(1.1);
+}
+
+
+/* container 5 */
+.container5{
+    display: flex;
+    background-color: rgb(61, 163, 163);
+    height: 600px;
+}
+.largimg1{
+    height: 500px;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-top: 20px;
+
+}
+.largimg2{
+    height: 400px;
+    border-radius: 10px;
+    margin-left: 40px;
+    margin-top: 100px;
+    transition: all 1s;
+    animation: largimg2 1s alternate infinite;
+}
+@keyframes largimg2{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(10px);
+    }
+}
